@@ -4,6 +4,7 @@ Created on Mon Nov 10 11:48:28 2025
 
 @author: louna
 """
+# Modification Étudiant B
 
 from sklearn.model_selection import train_test_split
 
